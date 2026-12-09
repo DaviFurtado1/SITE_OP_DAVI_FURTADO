@@ -24,6 +24,7 @@ body{
     backdrop-filter: blur(10px);
     max-width: 100%;
 }
+/* DIV DA FOOTER */
 .extra2{
     border: 2px solid rgb(47, 0, 255);
     width: 1800px;
@@ -162,6 +163,7 @@ a:hover{
 .body2{
     background-image: url(../_img/back22222.png) ;
 }
+/* Header da segunda página */
 .extraa{
     border: 2px solid rgb(0, 255, 106);
     width: 1900px;
@@ -173,6 +175,7 @@ a:hover{
     background-color: rgba(12, 247, 130, 0.1);
     backdrop-filter: blur(10px);
 }
+/* Footer da segunda página */
 .extraa2{
     border: 2px solid rgb(0, 255, 76);
     height: 70px;
@@ -219,10 +222,12 @@ a:hover{
     font-style: italic;
     border: 2px solid black;
 }
+/* Animação e mudança de cor nos inputs do formulário */
 .input:hover{
     cursor: pointer;
     transform: scale(1.03);
     transition: transform 0.6s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    /* Transition permite fazer a animação de maneira suave e discreta */
     background-color: rgba(56, 240, 1, 0.2);
     color: white;
 }
@@ -251,4 +256,17 @@ a:hover{
     text-align: center;
     display: flex;
     margin-left: -110px;
+}
+.botao{
+    width: 100px;
+    height: 30px;
+    align-self: center;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+.botao:hover{
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: transform 0.6s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+    color: black;
 }
