@@ -244,6 +244,11 @@ a:hover{
     color: white;
     text-align: center;
     display: flex;
+    margin-left: -350px;
+}
+.h1h3{
+    color: white;
+    text-align: center;
+    display: flex;
     margin-left: -110px;
 }
-/*  */
